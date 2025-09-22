@@ -1,0 +1,37 @@
+/* Home Page */
+.home {
+  padding: 2rem;
+}
+
+/* About Page */
+.about {
+  padding: 2rem;
+}
+
+.about-img {
+  width: 150px;
+  border-radius: 50%;
+  margin: 1rem 0;
+}
+
+/* Projects Page */
+.projects {
+  padding: 2rem;
+}
+
+/* Services Page */
+.services {
+  padding: 2rem;
+}
+
+.services ul {
+  list-style: disc;
+  text-align: left;
+  max-width: 400px;
+  margin: auto;
+}
+
+/* Contact Page */
+.contact {
+  padding: 2rem;
+}
