@@ -1,14 +1,22 @@
-import React from "react";
+/*
+  File: Home.js
+  Author: Mason Kerr
+  Student ID: 301517873
+  Date: September 23
+  Description: HTML for services page
+*/
 
+//HTML
 function Services() {
   return (
-    <div className="services">
-      <h2>Services</h2>
-      <ul>
-        <li>Web Development</li>
-        <li>JavaScript Programming</li>
-        <li>React Applications</li>
-        <li>Database Integration</li>
+    <div className="page services-page">
+      <h2>Skills & Services</h2>
+      <ul className="services-list">
+        <li>Front-End Web Development with HTML, CSS, and JavaScript (React)</li>
+        <li>Basic Software Development using Java, C#, and Python</li>
+        <li>Database work and SQL queries (Oracle SQL Developer)</li>
+        <li>Data analysis and automation with R and VBA</li>
+        <li>Collaborating on team projects and following software project workflows</li>
       </ul>
     </div>
   );

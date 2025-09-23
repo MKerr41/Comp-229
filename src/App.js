@@ -1,4 +1,13 @@
-import React from "react";
+/*
+  File: App.js
+  Author: Mason Kerr
+  Student ID: 301517873
+  Date: September 23
+  Description: Shell to run app through
+
+*/
+
+//Links and importing
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/navbar";
 import Home from "./pages/Home";
@@ -9,6 +18,7 @@ import Contact from "./pages/Contact";
 import "./App.css";
 import "./Pages.css";
 
+//HTML
 function App() {
   return (
     <Router>

@@ -1,29 +1,45 @@
-/* Home Page */
-.home {
+/*
+  File: Pages.css
+  Author: Mason Kerr
+  Student ID: 301517873
+  Date: September 23
+  Description: CSS for all full pages (everything except the navar)
+*/
+.page {
   padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
 }
 
-/* About Page */
-.about {
-  padding: 2rem;
+.headShotImg {
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+  position: absolute;
+  left: 10%;
+  transform: translateX(-40%)
 }
 
-.about-img {
-  width: 150px;
-  border-radius: 50%;
-  margin: 1rem 0;
+.projectCard {
+  flex: 1 1 300px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;  
 }
 
-/* Projects Page */
-.projects {
-  padding: 2rem;
+.ProjectImage {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 10px;
 }
-
-/* Services Page */
-.services {
-  padding: 2rem;
-}
-
 .services ul {
   list-style: disc;
   text-align: left;
@@ -31,7 +47,11 @@
   margin: auto;
 }
 
-/* Contact Page */
-.contact {
-  padding: 2rem;
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin-top: 20px;
 }
+

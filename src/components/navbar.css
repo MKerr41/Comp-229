@@ -1,7 +1,39 @@
+/*
+  File: navbar.css
+  Author: Mason Kerr
+  Student ID: 301517873
+  Date: September 23
+  Description: CSS for navbar
+*/
 .navbar {
-  background: #333;
+  display: flex;
+  align-items: center; 
+  justify-content: space-between; 
+  padding: 10px 20px;
+  background-color: #333;
   color: white;
-  padding: 1rem;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+
+.navbar-links {
+  flex: 1;
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+
+   /*Had to look up a demo for making the links in the absolute center, 
+   rather than centered between the right side of the logo and the right
+   side of the screen*/
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%)
 }
 
 .navbar h1 {
