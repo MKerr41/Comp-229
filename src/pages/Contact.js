@@ -16,7 +16,7 @@ function Contact() {
         <p>Email: mkerr41@my.centennialcollege.ca</p>
         <p>Phone: 647-111-1111</p>
         <p>LinkedIn: linkedin.com/in/mason-kerr/</p>
-      </div>
+    </div>
 
 
       <form className="contact-form" action="/" method="get"> {/*Return to home page*/}

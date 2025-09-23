@@ -36,17 +36,6 @@
   transform: translateX(-50%)
 }
 
-.navbar h1 {
-  margin: 0;
-}
-
-.navbar ul {
-  list-style: none;
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-  padding: 0;
-}
 
 .navbar a {
   color: white;
